@@ -1,0 +1,43 @@
+
+body {
+    background: #f4f7fb;
+}
+
+h1 {
+    font-size: 25px;
+}
+
+p, a {
+    font: 1.2em serif;
+}
+
+.card {
+    color: rgb(0, 12, 12);  
+    font-style: italic;
+}
+
+#main-title {
+    color: rgb(11, 11, 136);
+    font-style: oblique;
+}
+
+h1, h2, h3 {
+    color: rgb(47, 47, 95);
+}
+
+nav a {
+    font-style: oblique;
+    text-decoration: none;
+}
+
+ul li {
+    font-style: italic;
+}
+
+caption {
+    font-style: oblique;
+}
+
+thead, tbody {
+    font-style: italic;
+}
