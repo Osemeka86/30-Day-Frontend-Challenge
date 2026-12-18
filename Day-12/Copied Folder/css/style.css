@@ -1,0 +1,85 @@
+
+body {
+    background: #f4f7fb;
+}
+
+h1 {
+    font-size: 1.5rem;
+    font-weight: bold;
+    line-height: 1.6;
+    text-align: center;
+    letter-spacing: normal;
+    text-transform: capitalize;
+}
+
+p, a {
+    font: 1.2em serif;
+}
+
+.card {
+    color: oklab(13.974% -0.02307 -0.0061);  
+    font-style: italic;
+    background: #ac9e9e5e;
+    border-radius: 10px;
+}
+
+#main-title {
+    color: hsl(240, 76%, 30%);
+    font-style: oblique;
+    font-family: "Roboto", sans-serif;
+}
+
+h1, h2, h3 {
+    color: rgb(47, 47, 95);
+}
+
+.hero {
+    background-image: linear-gradient( rgba(0, 0, 0, 0.7)), url(/hero.jpg);
+    background-size: cover;
+    background-position: center; 
+    height: 30vh;
+    width: 100vw;
+    position: relative;
+    justify-content: center;
+    z-index: -1;
+}
+
+nav a {
+    font-style: oblique;
+    text-decoration: none;
+}
+
+.container {
+    justify-items: center;
+    align-content: center;
+}
+
+fieldset {
+    color: rgb(1, 26, 1);
+    font-size: 1.2rem;
+    font-weight: bold;
+    line-height: 1.2;
+    text-align: start;
+    letter-spacing: normal;
+    text-transform: capitalize;
+}
+
+ul li {
+    font-style: italic;
+    color: #0f0101;
+    font-family: "Edu+VIC+WA+NT+Hand", sans-serif;
+}
+
+ol li {
+    font-style: italic;
+    color: #0f0101;
+    font-family: "Edu+VIC+WA+NT+Hand", sans-serif;
+}
+
+caption {
+    font-style: oblique;
+}
+
+thead, tbody {
+    font-style: italic;
+}
