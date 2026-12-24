@@ -24,6 +24,7 @@ p, a {
     font-style: italic;
     background: #ac9e9e5e;
     border-radius: 10px;
+    visibility: hidden;
 }
 
 #main-title {
@@ -107,6 +108,8 @@ section a {
 
 .profile:hover {
     background-color: rgba(199, 209, 221, 0.404);
+    border-style: none;
+    cursor: pointer;
     color: rgb(155, 96, 96);
     transition: background-color 0,3s ease, transform 0.3s ease;
 }

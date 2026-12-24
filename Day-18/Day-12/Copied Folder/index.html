@@ -54,5 +54,13 @@
             <audio src="Day-09_video_introduction (1).mp3" controls >Personal Introduction</audio>
         </section>
     </main>
+    <script>
+        const profile = document.querySelector('.profile');
+        const card = document.querySelector('.card');
+        
+        profile.addEventListener("click", (e) => {
+            card.style.visibility="visible";
+        })
+    </script>
 </body>
 </html>
