@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A mini project on CSS">
+    <meta name="author" content="Udele Osemeka Joseph">
+    <title>Day 19 Task</title><link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Edu+VIC+WA+NT+Hand:wght@400..700&family=Instrument+Serif:ital@0;1&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Edu+VIC+WA+NT+Hand:wght@400..700&family=Instrument+Serif:ital@0;1&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <header class="hero-container">
+        <section class="hero">
+            <figure class="logo">
+                <figcaption></figcaption>
+                <img src="./images/logo.png" alt="Logo">
+            </figure>
+            <h1>Prestige <em>Fruits and Veggies</em></h1> 
+            <button><a href="#section-order" class="shop">Shop Now</a></button>
+        </section>
+    </header>
+    <nav class="navbar">
+        <ul>
+            <li><a href="#section-gallery">Produce gallery</a></li>
+            <li><a href="#section-statements">Statements</a></li>
+            <li><a href="#section-order">Purchase</a></li>
+            <li><a href="#section-contact">Contact</a></li>
+            <li><a href="#current-pricelist">Pricelist</a></li>
+        </ul>
+    </nav>
+    <main>
+        <section class="cards-container">
+            <div class="cards">
+                <h3>Our Special</h3>
+                <figure>
+                    <img src="https://static.vecteezy.com/system/resources/thumbnails/039/621/361/small/ai-generated-freshness-of-healthy-eating-vegetable-fruit-broccoli-tomato-cauliflower-generated-by-ai-free-photo.jpg" alt="ProduceOne">
+                </figure>
+                <p>
+                    Fresh daily staples handpicked to fuel your week effortlessly.
+                </p>
+            </div>
+            <div class="cards">
+                <h3>Our Medium</h3>
+                <figure>
+                    <img src="https://static.vecteezy.com/system/resources/thumbnails/069/249/197/small/a-pile-of-different-fruits-and-vegetables-free-photo.jpeg" alt="ProduceTwo">
+                </figure>
+                <p>
+                    Crisp, wholesome produce bundles built for happy, healthy dinners.
+                </p>
+            </div>
+            <div class="cards">
+                <h3>Our Economy</h3>
+                <figure>
+                    <img src="https://static.vecteezy.com/system/resources/thumbnails/069/464/062/small_2x/fresh-fruit-and-vegetable-tray-free-photo.jpg" alt="ProduceThree">
+                </figure>
+                <p>
+                    Vibrant seasonal fruits packed with natural sweetness and energy.
+                </p>
+            </div>
+        </section>
+        <section id="section-gallery">
+            <article>
+                <h2 class="gallery-button">Our Priceless Freshs</h2>
+                <figure class="gallery">
+                    <img src="https://static.vecteezy.com/system/resources/thumbnails/039/621/361/small/ai-generated-freshness-of-healthy-eating-vegetable-fruit-broccoli-tomato-cauliflower-generated-by-ai-free-photo.jpg" alt="ProduceOne">
+                    <img src="https://static.vecteezy.com/system/resources/thumbnails/069/249/197/small/a-pile-of-different-fruits-and-vegetables-free-photo.jpeg" alt="ProduceTwo">
+                    <img src="https://static.vecteezy.com/system/resources/thumbnails/069/464/062/small_2x/fresh-fruit-and-vegetable-tray-free-photo.jpg" alt="ProduceThree">
+                    <img src="https://static.vecteezy.com/system/resources/thumbnails/062/457/022/small/a-group-of-fruits-and-vegetables-on-a-white-background-free-photo.jpg" alt="ProduceFour">
+                </figure>
+            </article>
+        </section>
+        <section id="section-statements">
+            <article>
+                <h3>Mission</h3>
+                <p>
+                    Savor the Niger Delta’s finest harvest, where crisp,<br> 
+                    handpicked produce meets gracious, dedicated staff<br> 
+                    delivering classic quality every single day
+                </p>
+            </article>
+            <article>
+                <h3>Vision</h3>
+                <p>
+                    To reign as the Niger Delta’s most trusted produce<br> 
+                    sanctuary, elevating daily dining through timeless<br> 
+                    freshness, prestige, and impeccable service.
+                </p>
+            </article>
+        </section>
+        <section id="section-order">
+            <form action="#" method="post">
+                <legend><h3>Contact us</h3></legend><br>
+                <label for="fullname">Full name</label><br>
+                <input type="text" name="fullname" required placeholder="Please enter your fullname here"><br><br>
+                <label for="email">Email</label><br>
+                <input type="email" name="email" required placeholder="jones123@gmail.com"><br><br>
+                <label for="phone">Phone contact</label><br>
+                <input type="tel" name="phone" required placeholder="09012345678"><br><br>
+                <label for="message" class="label-textarea">Full name</label><br>
+                <textarea type="message" name="message" required placeholder="Please enter your message here" cols="52" rows="6"></textarea><br><br>
+                <label for="packs">Exclusive pack</label>
+                <input type="checkbox" name="packs" value="exclusive-pack">&emsp;
+                <label for="packs">Special pack</label>
+                <input type="checkbox" name="packs" value="special-pack">&emsp;
+                <label for="packs">Medium pack</label>
+                <input type="checkbox" name="packs" value="medium-pack">&emsp;
+                <label for="packs">Economy pack</label>
+                <input type="checkbox" name="packs" value="economy-pack">&emsp;<br><br>
+                <input type="submit" value="Submit">
+                
+            </form>
+        </section>
+        <section id="section-contact">
+
+        </section>
+    </main>
+    <footer>
+        <section id="current-pricelist">
+            <p>
+                <ul class="pricelist">
+                    <li>Exclusive pack = <strong>#20,000</strong></li>
+                    <li>Special pack = <strong>#15,000</strong></li>
+                    <li>Medium pack = <strong>#7,000</strong></li>
+                    <li>Economy pack = <strong>#2,000</strong></li>
+                </ul>
+            </p>
+        </section>
+        <section>
+            &copy;2026 &emsp;Freshness and crispness, the hallmark of our delivery!
+        </section>
+        <button class="top"><a href="#">Top</a></button>
+    </footer>
+</body>
+</html>
