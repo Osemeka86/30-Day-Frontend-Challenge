@@ -269,7 +269,7 @@ footer {
 
 /*-------------------Device responsiveness (phone) -----------*/
 @media (min-width: 375px) {
-   .cards-container {
+    .cards-container {
         display: block;
         gap: 10px;
         margin-top: 10px;
@@ -277,12 +277,12 @@ footer {
         justify-items: center;
         align-items: center;
     }
-
+    
     .navbar {
         height: 33vh;
         background-color: #0c0101a4;;
     }
-
+    
     .navbar ul {
         display: flex;
         flex-direction: column;
@@ -290,16 +290,16 @@ footer {
         justify-content: stretch;
         list-style-type: none;
     }
-
-
+    
+    
     .cards {
         width: 90%;
     }
-
+    
     .gallery {
         display: block;
     } 
-
+    
     #section-statements {
         display: block;
         flex-direction: row;
@@ -307,15 +307,16 @@ footer {
     }
 }
 
+/*-------------------Device responsiveness (Tablet and Desktop) -----------*/
 @media (min-width: 768px) {
-   .cards-container {
+    .cards-container {
         display: flex;
         gap: 10px;
         margin-top: 10px;
         width: 100%;
         justify-content: center;
     }
-
+    
     .navbar {
         position: sticky;
         top: 20px;
@@ -327,22 +328,22 @@ footer {
         border-radius: 10px;
         z-index: 100;
     }
-
+    
     .navbar ul {
         display: flex;
         flex-direction: row;
         justify-content: space-around;
         list-style-type: none;
     }
-
+    
     .cards {
         width: 90%;
     }
-
+    
     .gallery {
         display: block;
     } 
-
+    
     #section-statements {
         display: flex;
         flex-direction: row;
@@ -350,6 +351,7 @@ footer {
     }
 }
 
+/*-------------------Device responsiveness (Desktop) -----------*/
 @media (min-width: 1200px) {
     .cards-container {
         display: flex;
