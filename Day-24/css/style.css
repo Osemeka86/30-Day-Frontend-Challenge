@@ -1,0 +1,25 @@
+
+/*---------------------Styling element -----------------------------*/
+.highlight {
+    color: red;
+    font-size: 35px;
+    font-style: italic;
+    text-align: center;
+}
+
+button {
+    height: 3rem;
+    width: 15rem;
+    background-color: blue;
+    color: white;
+    font-size: 25px;
+    border-radius: 10px;
+    position: relative;
+    left: 30%;
+    right: 20%;
+}
+
+img {
+    height: 15rem;
+    width: 25rem;
+}
