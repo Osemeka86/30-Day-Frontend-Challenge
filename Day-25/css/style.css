@@ -1,0 +1,94 @@
+
+/*--------------- Header styles ---------------------------------*/
+h1 {
+    font-size: 100px;
+    font-style: italic;
+    justify-self: center;
+}
+
+main {
+    justify-self: center;
+    align-self: center;
+}
+
+#addButton {
+   width: 8rem;
+   height: 3rem;
+   font-size: large;
+   border-radius: 10px;
+   background-color: rgba(31, 211, 46, 0.904);
+}
+
+#addButton:hover {
+   width: 8rem;
+   height: 3rem;
+   font-size: large;
+   border-radius: 10px;
+   background-color: rgba(31, 211, 46, 0.397);
+}
+
+#resetButton {
+    width: 8rem;
+    height: 3rem;
+    font-size: large;
+    border-radius: 10px;
+    background-color: rgb(57, 40, 214);
+}
+
+#resetButton:hover {
+    width: 8rem;
+    height: 3rem;
+    font-size: large;
+    border-radius: 10px;
+    background-color: rgba(57, 40, 214, 0.397);
+}
+
+#subtractButton {
+   width: 8rem;
+   height: 3rem;
+   font-size: large;
+   border-radius: 10px;
+   background-color: red;
+}
+
+#Button:hover {
+   width: 8rem;
+   height: 3rem;
+   font-size: large;
+   border-radius: 10px;
+   background-color: rgba(255, 0, 0, 0.397);
+}
+
+section {
+    margin-top: 30px;
+    font-size: 20px;
+}
+
+label {
+    font-style: italic;
+    font-size: 30px;
+}
+
+input {
+    width: 25rem;
+    height: 2rem;
+    background-color: rgb(241, 247, 250);
+    border-radius: 5px;
+    font-size: 18px;
+}
+
+#submit {
+   width: 8rem;
+   height: 3rem;
+   font-size: large;
+   border-radius: 10px;
+   background-color: rgba(31, 211, 46, 0.904);
+}
+
+#submit:hover {
+   width: 8rem;
+   height: 3rem;
+   font-size: large;
+   border-radius: 10px;
+   background-color: rgba(31, 211, 46, 0.397);
+}
