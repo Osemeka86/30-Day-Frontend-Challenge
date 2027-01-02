@@ -1,0 +1,482 @@
+/*----------------------Color variables and Elements --------------*/
+:root {
+    --body: #fff;
+    --container: #eedddd;
+    --header: #74c488;
+    --main: #e2dcdc;
+    --text: #140101;
+    --footer: #0c0a0aaf;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: var(--body);
+    font-style: italic;
+}
+
+.container {
+    position: relative;
+    place-self: center;
+    width: 24rem;
+    height: 35rem;
+    background-color: var(--container);
+    border-radius: 5px;
+}
+
+header {
+    width: 24rem;
+    height: 7rem;
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+    background-color: var(--header);
+    justify-self: center;
+    text-align: center;
+}
+
+p {
+    font-size: 18px;
+}
+
+h1 {
+    font-size: 2rem;
+}
+
+h3 {
+    font-size: 1.5rem;
+}
+
+main {
+    place-items: start;
+    margin-left: 10px;
+    background-color: var(--main);
+}
+
+.hero {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.35)), url(/Electrolysis.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 10rem;
+    width: 24rem;
+    margin-left: -10px;
+}
+
+.questionContainer {
+    height: 18.5rem;
+    width: 24rem;
+    margin-left: -10px;
+}
+
+#name, #interest {
+    height: 2rem;
+    width: 20rem;
+    border-style: none;
+    border-radius: 5px;
+    font-size: 18px;
+}
+
+#name:hover, #interest:hover {
+    height: 2rem;
+    width: 20rem;
+    border-style: none;
+    border-radius: 5px;
+    font-size: 18px;
+    background-color: #ffffff6c;
+}
+
+#takeQuiz {
+    height: 2rem;
+    width: 20rem;
+    border-style: none;
+    border-radius: 5px;
+    font-size: 18px;
+    background-color: rgb(38, 38, 224);
+    color: white;
+}
+
+#takeQuiz:hover {
+    height: 2rem;
+    width: 20rem;
+    border-style: none;
+    border-radius: 5px;
+    font-size: 18px;
+    background-color: rgba(38, 38, 224, 0.548);
+    color: white;
+}
+
+#submit:hover {
+    height: 2rem;
+    width: 20rem;
+    border-style: none;
+    border-radius: 5px;
+    font-size: 18px;
+    background-color: rgba(38, 38, 224, 0.623);
+    color: rgba(255, 255, 255, 0.61);
+}
+
+.questionDiv {
+    height: 5rem;
+    width: 20rem;
+    font-size: 19px;
+    padding-top: 10px;
+    margin-left: 10px;
+}
+
+.optionDiv ul li {
+    list-style-type: none;
+    height: 2.3rem;
+    width: 23rem;
+    background-color: rgb(185, 185, 231);
+    border-radius: 5px;
+    padding-top: 3px;
+    cursor: pointer;
+    margin: 5px 10px 5px -30px;
+    text-indent: 5px;
+}
+
+.optionDiv ul li:hover {
+    list-style-type: none;
+    height: 2.3rem;
+    width: 23rem;
+    background-color: rgba(11, 11, 199, 0.445);
+    border-radius: 5px;
+    padding-top: 3px;
+    cursor: pointer;
+    margin: 5px 10px 5px -30px;
+    text-indent: 5px;
+}
+
+.option.optionSelection {
+    list-style-type: none;
+    height: 2.3rem;
+    width: 23rem;
+    background-color: rgba(11, 11, 199, 0.445);
+    border-radius: 5px;
+    padding-top: 3px;
+    cursor: pointer;
+    margin: 5px 10px 5px -30px;
+    text-indent: 5px;
+}
+
+.buttons {
+    display: flex;
+    flex-direction: row;
+    gap: 105px;
+}
+
+.prevButton, .nextButton {
+    width: 5rem;
+    height: 3rem;
+    border-radius: 10px;
+    border-style: none;
+    background-color: rgb(48, 48, 180);
+    color: whitesmoke;
+    font-size: 18px;
+    font-style: italic;
+}
+
+.submitButton {
+    width: 5rem;
+    height: 3rem;
+    border-radius: 10px;
+    border-style: none;
+    background-color: rgba(180, 48, 66);
+    color: whitesmoke;
+    font-size: 18px;
+    font-style: italic;
+}
+
+.submitButton:hover {
+    width: 5rem;
+    height: 3rem;
+    border-radius: 10px;
+    border-style: none;
+    background-color: rgba(180, 48, 66, 0.685);
+    color: whitesmoke;
+    font-size: 18px;
+    font-style: italic;
+}
+
+.takeQuizAgain {
+    width: 10rem;
+    height: 3rem;
+    border-radius: 10px;
+    border-style: none;
+    background-color: rgb(48, 48, 180);
+    color: whitesmoke;
+    font-size: 18px;
+    font-style: italic;
+}
+
+.takeQuizAgain:hover {
+    width: 10rem;
+    height: 3rem;
+    border-radius: 10px;
+    border-style: none;
+    background-color: rgba(48, 48, 180, 0.548);
+    color: whitesmoke;
+    font-size: 18px;
+    font-style: italic;
+}
+
+.prevButton:hover, .nextButton:hover {
+    width: 5rem;
+    height: 3rem;
+    border-radius: 10px;
+    background-color: rgba(48, 48, 180, 0.575);
+    color: rgba(245, 245, 245, 0.623);
+    font-size: 18px;
+    font-style: italic;
+}
+
+footer {
+    height: 5.2rem;
+    width: 24rem;
+    border-bottom-left-radius: 5px;
+    border-bottom-right-radius: 5px;
+    color: rgba(249, 250, 250, 0.836);
+    background-color: var(--footer);
+}
+
+.footer {
+    height: 5.2rem;
+    width: 24rem;
+    border-bottom-left-radius: 5px;
+    border-bottom-right-radius: 5px;
+    color: rgba(249, 250, 250, 0.836);
+    background-color: var(--footer);
+}
+
+/*----------------------Device responsiveness-------------------*/
+@media (min-width: 375px) {
+    .container {
+        width: 24rem;
+    }
+    
+    header {
+        width: 24rem;
+    }
+    
+    main {
+        width: 22rem;
+    }
+    
+    .questionContainer {
+        width: 24rem;
+    }
+
+    .questionDiv{
+        width: 24rem;
+    }
+
+    .hero {
+        width: 24rem;
+    }
+
+    .optionDiv {
+        width: 24rem;
+    }
+
+    .form {
+        width: 24rem;
+    }
+
+    footer {
+       width: 24rem;
+    }
+}
+
+
+@media (min-width: 678px) {
+    .container {
+       width: 50rem;
+    }
+
+    header {
+        width: 50rem;
+        font-size: 5rem;
+        color: rgb(37, 37, 196);
+    }
+
+    main {
+       width: 48rem;
+    }
+
+    #name, #interest {
+        height: 2.5rem;
+        width: 45rem;
+        border-style: none;
+        border-radius: 5px;
+        font-size: 20px;
+    }
+
+    #name:hover, #interest:hover {
+        height: 2.5rem;
+        width: 45rem;
+        border-style: none;
+        border-radius: 5px;
+        font-size: 20px;
+        background-color: #ffffff6c;
+    }
+
+    #takeQuiz {
+        height: 2.5rem;
+        width: 45rem;
+        border-style: none;
+        border-radius: 5px;
+        font-size: 20px;
+        background-color: rgb(38, 38, 224);
+        color: white;
+    }
+
+    #takeQuiz:hover {
+        height: 2.5rem;
+        width: 45rem;
+        border-style: none;
+        border-radius: 5px;
+        font-size: 20px;
+        background-color: rgba(38, 38, 224, 0.548);
+        color: white;
+    }
+
+    .questionContainer {
+        width: 50rem;
+    }
+
+    .questionDiv{
+        width: 50rem;
+    }
+
+    .optionDiv ul li {
+        list-style-type: none;
+        height: 2.3rem;
+        width: 48rem;
+        background-color: rgb(185, 185, 231);
+        border-radius: 5px;
+        padding-top: 3px;
+        cursor: pointer;
+        margin: 5px 10px 5px -30px;
+        text-indent: 5px;
+    }
+
+    .optionDiv ul li:hover {
+        list-style-type: none;
+        height: 2.3rem;
+        width: 48rem;
+        background-color: rgba(11, 11, 199, 0.445);
+        border-radius: 5px;
+        padding-top: 3px;
+        cursor: pointer;
+        margin: 5px 10px 5px -30px;
+        text-indent: 5px;
+    }
+
+    .option.optionSelection {
+        list-style-type: none;
+        height: 2.3rem;
+        width: 48rem;
+        background-color: rgba(11, 11, 199, 0.445);
+        border-radius: 5px;
+        padding-top: 3px;
+        cursor: pointer;
+        margin: 5px 10px 5px -30px;
+        text-indent: 5px;
+    }
+
+    .buttons {
+        display: flex;
+        flex-direction: row;
+        gap: 350px;
+    }
+
+    .prevButton, .nextButton {
+        width: 8rem;
+        height: 4rem;
+        border-radius: 10px;
+        border-style: none;
+        background-color: rgb(48, 48, 180);
+        color: whitesmoke;
+        font-size: 20px;
+        font-style: italic;
+    }
+
+    .submitButton {
+        width: 8rem;
+        height: 4rem;
+        border-radius: 10px;
+        border-style: none;
+        background-color: rgba(180, 48, 66);
+        color: whitesmoke;
+        font-size: 20px;
+        font-style: italic;
+    }
+
+    .submitButton:hover {
+        width: 8rem;
+        height: 4rem;
+        border-radius: 10px;
+        border-style: none;
+        background-color: rgba(180, 48, 66, 0.685);
+        color: whitesmoke;
+        font-size: 20px;
+        font-style: italic;
+    }
+
+    .takeQuizAgain {
+        width: 12rem;
+        height: 4rem;
+        border-radius: 10px;
+        border-style: none;
+        background-color: rgb(48, 48, 180);
+        color: whitesmoke;
+        font-size: 20px;
+        font-style: italic;
+    }
+
+    .prevButton:hover, .nextButton:hover {
+        width: 8rem;
+        height: 4rem;
+        border-radius: 10px;
+        background-color: rgba(48, 48, 180, 0.575);
+        color: rgba(245, 245, 245, 0.623);
+        font-size: 20px;
+        font-style: italic;
+    }
+
+    footer {
+        height: 5.0rem;
+        width: 50rem;
+        margin-top: 5px;
+        border-bottom-left-radius: 5px;
+        border-bottom-right-radius: 5px;
+        color: rgba(249, 250, 250, 0.836);
+        background-color: var(--footer);
+    }
+
+    .footer {
+        height: 5.0rem;
+        width: 50rem;
+        border-bottom-left-radius: 5px;
+        border-bottom-right-radius: 5px;
+        color: rgba(249, 250, 250, 0.836);
+        background-color: var(--footer);
+    }
+
+    .hero {
+        width: 50rem;
+    }
+
+    .optionDiv {
+        width: 50rem;
+    }
+
+    .option.optionSelection{
+        width: 48rem;
+    }
+
+    .form {
+        width: 50rem;
+    }
+}
+
